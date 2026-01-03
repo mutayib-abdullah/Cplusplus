@@ -1,2 +1,2 @@
-# Python-Learning
+# C++_Learning
 Beginner friendly
