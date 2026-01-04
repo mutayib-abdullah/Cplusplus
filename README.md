@@ -1,2 +1,2 @@
 # C++_Learning
-Beginner friendly
+Have Fun Through Coding
