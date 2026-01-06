@@ -7,11 +7,11 @@ int main() {
     {
 
         //break statement
-        cout << i << endl;
 
         if (i==2){
             break;
         }
+                cout << i << endl;
     }
 
  //continue statement
