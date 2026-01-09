@@ -3,41 +3,43 @@ using namespace std;
 
 class employee
 {
-    private:
+private:
     int a, b, c;
 
-    public:
+public:
     int d, e;
 
-     void SetData (int a1, int b1, int c1);
-    void GetData () {
+    void SetData(int a1, int b1, int c1);
+    void GetData()
+    {
 
-        cout<<"The value of a is "<<a<<endl;
-        cout<<"The value of b is "<<b<<endl;
-        cout<<"The value of c is "<<c<<endl;
-        cout<<"The value of d is "<<d<<endl;
-        cout<<"The value of e is "<<e<<endl;
+        cout << "The value of a is " << a << endl;
+        cout << "The value of b is " << b << endl;
+        cout << "The value of c is " << c << endl;
+        cout << "The value of d is " << d << endl;
+        cout << "The value of e is " << e << endl;
     }
 };
 
-void employee::SetData (int a1, int b1, int c1){
+void employee::SetData(int a1, int b1, int c1)
+{
 
     a = a1;
     b = b1;
     c = c1;
 }
 
+int main()
+{
 
-int main() {
-    
-employee harry;
+    employee harry;
 
-//harry.a = 88; private data cannot be accessed.
-harry.d = 10;
-harry.e = 20;
+    // harry.a = 88; private data cannot be accessed.
+    harry.d = 10;
+    harry.e = 20;
 
-harry.SetData (33, 44, 55);
-harry.GetData();
+    harry.SetData(33, 44, 55);
+    harry.GetData();
 
     return 0;
 }
