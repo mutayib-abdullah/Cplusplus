@@ -15,6 +15,6 @@ int main()
 {
     Base b;
     Derived b;
-    cout << b.a; //Wont run as its protected
+  //  cout << b.a; Wont run as its protected
     return 0;
 }
